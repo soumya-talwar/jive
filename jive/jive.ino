@@ -131,6 +131,8 @@ void handleButtons() {
 void setup() {
   pinMode(STATE_BUTTON, INPUT_PULLUP);
   pinMode(POWER_BUTTON, INPUT_PULLUP);
+  pinMode(15, OUTPUT);
+  digitalWrite(15, HIGH);
   Serial.begin(115200);
   tft.begin();
   tft.setRotation(1);
@@ -200,3 +202,4 @@ void loop() {
     xPos += repeatWidth;
   }
 }
+
